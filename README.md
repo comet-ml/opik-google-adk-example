@@ -34,7 +34,7 @@ cp .env.example .env   # Windows: copy .env.example .env
 Fill in `.env`:
 
 - `GOOGLE_API_KEY`: a free Gemini key from [Google AI Studio](https://aistudio.google.com/apikey).
-- `OPIK_API_KEY` and `OPIK_WORKSPACE`: from a free [Opik Cloud account](https://www.comet.com/signup?from=llm). You can also leave them blank and run `uv run opik configure` once, or point `OPIK_URL_OVERRIDE` at a [self-hosted Opik](https://www.comet.com/docs/opik/self-host/overview).
+- `OPIK_API_KEY` and `OPIK_WORKSPACE`: from a free [Opik Cloud account](https://www.comet.com/signup?from=llm&utm_source=github&utm_medium=referral&utm_campaign=opik-google-adk-example&utm_content=readme). You can also leave them blank and run `uv run opik configure` once, or point `OPIK_URL_OVERRIDE` at a [self-hosted Opik](https://www.comet.com/docs/opik/self-host/overview?utm_source=github&utm_medium=referral&utm_campaign=opik-google-adk-example&utm_content=readme).
 
 Free Gemini keys have low per-minute and per-day limits. The agent retries rate-limited calls and the evaluation runs only two cases at a time, but one evaluation makes about 100 Gemini calls (about 200 for `compare.py`), so a free key can still run out. A case that still fails after its retries is reported as an error and left unscored instead of stopping the run.
 
@@ -190,8 +190,8 @@ tests/              offline tests for the tools, metrics, test cases, run_turn a
 
 ## Learn more
 
-- [Opik's Google ADK integration docs](https://www.comet.com/docs/opik/integrations/adk)
-- [Evaluating agents with Opik](https://www.comet.com/docs/opik/evaluation/overview)
+- [Opik's Google ADK integration docs](https://www.comet.com/docs/opik/integrations/adk?utm_source=github&utm_medium=referral&utm_campaign=opik-google-adk-example&utm_content=readme)
+- [Evaluating agents with Opik](https://www.comet.com/docs/opik/evaluation/overview?utm_source=github&utm_medium=referral&utm_campaign=opik-google-adk-example&utm_content=readme)
 - [Opik on GitHub](https://github.com/comet-ml/opik)
 
 ## License
